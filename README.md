@@ -1,4 +1,4 @@
-# MARS — Master Any Repo System
+# Master Any Repo System (MARS)
 
 <p align="center">
   <img src="assets/mars-learning-loop.svg" alt="MARS guides you from an unfamiliar repository to understanding its architecture, tracing its code, practicing a change, and explaining what you learned." width="900" />
@@ -6,7 +6,7 @@
 
 <p align="center"><strong>From “What is this repo?” to “I can explain and change it.”</strong></p>
 
-**MARS** is a portable AI mentorship skill for learning unfamiliar codebases one layer at a time.
+**Master Any Repo System (MARS)** is a portable AI mentorship skill for learning unfamiliar codebases one layer at a time.
 
 MARS is a portable set of instructions and practical templates for AI coding agents. It guides an agent to teach a repository from its purpose and architecture down to important code paths, while adapting to the learner's experience and goals.
 
@@ -40,6 +40,7 @@ MARS is a teaching workflow. The model needs access to the target repository; a 
 - [`docs/INSTALL.md`](docs/INSTALL.md): adapt MARS to the agent you use.
 - [`docs/METHOD.md`](docs/METHOD.md): teaching stages and depth options.
 - [`docs/SAFETY.md`](docs/SAFETY.md): safe repository exploration expectations.
+- [`docs/LEARNING-DESIGN.md`](docs/LEARNING-DESIGN.md): learning-science rationale, design choices, and limitations.
 - [`examples/DEMO.md`](examples/DEMO.md): sample interaction outline for a video.
 
 ## How MARS works
@@ -54,6 +55,10 @@ flowchart TD
     F --> G[Review evidence and update progress]
     G --> D
 ```
+
+## Designed for learning that sticks
+
+MARS uses short explanations followed by recall, useful feedback, learner choice, and practice that gradually removes scaffolding. These choices draw on research about retrieval practice, spacing, cognitive load, and learner autonomy. They make the learning process more deliberate; they do not guarantee engagement or complete understanding. See the evidence and limits in [`docs/LEARNING-DESIGN.md`](docs/LEARNING-DESIGN.md).
 
 ## Principles
 

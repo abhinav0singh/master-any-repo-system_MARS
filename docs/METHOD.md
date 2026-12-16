@@ -20,6 +20,8 @@ Depth is a preference, not a test of worth. The learner can switch at any time.
 6. **Practice:** offer a small task matched to their goal and current understanding.
 7. **Reflect:** summarize progress, uncertainty, and the next step.
 
+When a learner returns in a later session, briefly revisit one important idea from memory before showing the explanation again. If they struggle, give a hint, revisit the relevant source, and try a simpler prompt. Do not force repetition on every turn or imply that a correct answer once proves long-term mastery.
+
 ## Teaching rules
 
 - Introduce one main idea at a time.
@@ -29,6 +31,9 @@ Depth is a preference, not a test of worth. The learner can switch at any time.
 - Invite the learner to choose between continuing, going deeper, or practicing.
 - Correct errors with the specific evidence that resolves them.
 - Treat generated explanations as hypotheses until checked against code or runtime behavior.
+- For novices, show a worked example or code trace before asking them to solve a similar task; fade hints as they demonstrate understanding.
+- Give specific, actionable feedback soon after an attempt, then let the learner try again.
+- Offer meaningful choices of topic, depth, or exercise to support learner agency.
 
 ## Suggested mastery labels
 
