@@ -1,6 +1,12 @@
 # MARS — Master Any Repo System
 
-**Understand an unfamiliar codebase. Learn it in layers. Make changes with confidence.**
+<p align="center">
+  <img src="assets/mars-learning-loop.svg" alt="MARS guides you from an unfamiliar repository to understanding its architecture, tracing its code, practicing a change, and explaining what you learned." width="900" />
+</p>
+
+<p align="center"><strong>From “What is this repo?” to “I can explain and change it.”</strong></p>
+
+**MARS** is a portable AI mentorship skill for learning unfamiliar codebases one layer at a time.
 
 MARS is a portable set of instructions and practical templates for AI coding agents. It guides an agent to teach a repository from its purpose and architecture down to important code paths, while adapting to the learner's experience and goals.
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="280" viewBox="0 0 1080 280" role="img" aria-labelledby="title desc">
+  <title id="title">The MARS codebase learning journey</title>
+  <desc id="desc">Explore a repository, map its architecture, trace a feature, practice a change, and explain what you learned.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101827"/><stop offset="1" stop-color="#172b3e"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" x2="1">
+      <stop offset="0" stop-color="#53d6c7"/><stop offset="1" stop-color="#8aa7ff"/>
+    </linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1080" height="280" rx="24" fill="url(#bg)"/>
+  <text x="48" y="58" fill="#ffffff" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700">A guided path through any codebase</text>
+  <text x="48" y="86" fill="#a9bbce" font-family="Segoe UI,Arial,sans-serif" font-size="15">Learn the system. Follow the evidence. Build confidence by doing.</text>
+  <path d="M120 163 H960" fill="none" stroke="#40566b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M120 163 H960" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round" stroke-dasharray="840" stroke-dashoffset="840">
+    <animate attributeName="stroke-dashoffset" from="840" to="0" dur="5s" repeatCount="indefinite"/>
+  </path>
+  <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g><circle cx="120" cy="163" r="23" fill="#173f4c" stroke="#53d6c7" stroke-width="2"/><text x="120" y="169" fill="#b9fff4" font-size="18" font-weight="700">1</text><text x="120" y="211" fill="#fff" font-size="15" font-weight="600">Explore</text><text x="120" y="233" fill="#a9bbce" font-size="12">purpose + files</text></g>
+    <g><circle cx="330" cy="163" r="23" fill="#173f4c" stroke="#53d6c7" stroke-width="2"/><text x="330" y="169" fill="#b9fff4" font-size="18" font-weight="700">2</text><text x="330" y="211" fill="#fff" font-size="15" font-weight="600">Map</text><text x="330" y="233" fill="#a9bbce" font-size="12">architecture + links</text></g>
+    <g><circle cx="540" cy="163" r="23" fill="#263653" stroke="#84a8ff" stroke-width="2"/><text x="540" y="169" fill="#d5e1ff" font-size="18" font-weight="700">3</text><text x="540" y="211" fill="#fff" font-size="15" font-weight="600">Trace</text><text x="540" y="233" fill="#a9bbce" font-size="12">follow real code</text></g>
+    <g><circle cx="750" cy="163" r="23" fill="#263653" stroke="#84a8ff" stroke-width="2"/><text x="750" y="169" fill="#d5e1ff" font-size="18" font-weight="700">4</text><text x="750" y="211" fill="#fff" font-size="15" font-weight="600">Practice</text><text x="750" y="233" fill="#a9bbce" font-size="12">small safe changes</text></g>
+    <g><circle cx="960" cy="163" r="23" fill="#263653" stroke="#84a8ff" stroke-width="2"/><text x="960" y="169" fill="#d5e1ff" font-size="18" font-weight="700">5</text><text x="960" y="211" fill="#fff" font-size="15" font-weight="600">Explain</text><text x="960" y="233" fill="#a9bbce" font-size="12">show what you know</text></g>
+  </g>
+  <circle r="8" fill="#fff" filter="url(#glow)">
+    <animateMotion dur="5s" repeatCount="indefinite" path="M120 163 H960"/>
+  </circle>
+</svg>
